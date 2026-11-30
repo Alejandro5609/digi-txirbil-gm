@@ -12,13 +12,12 @@ Tener las cuentas listas, la web publicada y entender el encargo de TXIRBIL.
 ## ✅ Tareas
 1. Seguir la [guía de arranque](../00-guia-de-arranque.md) completa.
 2. Leer el [dosier de TXIRBIL](../empresa-txirbil.md) y la [guía para hacer la web con IA](../guia-programar-con-ia.md).
-3. **Actividad «La nube en mi vida»**: apunta en el README 5 servicios en la nube que usas cada día (por ejemplo WhatsApp, Gmail, Netflix, Google Drive…) y qué pasaría si mañana desaparecieran.
-4. Descargar el [diario de prompts](../diario-de-prompts.xlsx), rellenar tu nombre y la primera entrada, y subirlo (instrucciones en la hoja «Instrucciones»).
+3. Descargar el [diario de prompts](../diario-de-prompts.xlsx), rellenar tu nombre y la primera entrada, y subirlo (instrucciones en la hoja «Instrucciones»).
 
 ## 📦 Entregables
 - [ ] Web publicada en GitHub Pages con tu nombre en el título
 - [ ] Verificación en dos pasos activada en GitHub
-- [ ] README con tu URL y la actividad «La nube en mi vida»
+- [ ] README con tu URL.
 - [ ] Diario: primera entrada
 
 ## 🏁 Terminado cuando…
