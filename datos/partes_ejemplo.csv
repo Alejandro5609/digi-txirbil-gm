@@ -1,0 +1,72 @@
+Marca temporal,Código de operario,Turno,Máquina,Pieza,Piezas buenas,Piezas defectuosas,¿Ha habido incidencia?,Descripción de la incidencia
+02/11/2026 13:52:00,OP-05,Mañana,TC-01,TX-1103 Pasador de enganche,105,4,Sí,"Pieza fuera de cota, se ajusta corrector"
+02/11/2026 13:55:00,OP-03,Mañana,TC-01,TX-1301 Piñón de transmisión,159,4,No,
+02/11/2026 13:58:00,OP-01,Mañana,CM-01,TX-1103 Pasador de enganche,38,2,Sí,Atasco del transportador de viruta
+02/11/2026 21:44:00,OP-05,Tarde,TC-02,TX-1802 Placa de anclaje,160,6,No,
+02/11/2026 21:45:00,OP-01,Tarde,FC-01,TX-1301 Piñón de transmisión,129,2,No,
+02/11/2026 21:52:00,OP-02,Tarde,TC-01,TX-1403 Tapa de cilindro,116,1,No,
+02/11/2026 21:55:00,OP-03,Tarde,TC-02,TX-1301 Piñón de transmisión,118,1,No,
+03/11/2026 13:30:00,OP-06,Mañana,TC-02,TX-1802 Placa de anclaje,129,3,Sí,"Avería del husillo, máquina parada"
+03/11/2026 13:33:00,OP-06,Mañana,TC-02,TX-1403 Tapa de cilindro,30,0,Sí,"Avería del husillo, máquina parada"
+03/11/2026 13:49:00,OP-04,Mañana,CM-02,TX-1802 Placa de anclaje,129,3,Sí,Falta de material
+03/11/2026 13:54:00,OP-06,Mañana,TC-01,TX-1503 Casquillo antivibración,111,2,No,
+03/11/2026 21:33:00,OP-04,Tarde,CM-01,TX-1301 Piñón de transmisión,52,0,Sí,Atasco del transportador de viruta
+03/11/2026 21:34:00,OP-02,Tarde,CM-02,TX-1003 Casquillo de rodamiento,77,1,No,
+03/11/2026 21:38:00,OP-06,Tarde,CM-02,TX-1003 Casquillo de rodamiento,45,2,No,
+04/11/2026 13:40:00,OP-01,Mañana,CM-02,TX-1503 Casquillo antivibración,110,2,No,
+04/11/2026 13:55:00,OP-02,Mañana,TC-01,TX-1301 Piñón de transmisión,156,4,No,
+04/11/2026 13:56:00,OP-06,Mañana,TC-01,TX-1301 Piñón de transmisión,114,3,No,
+04/11/2026 21:35:00,OP-03,Tarde,FC-01,TX-1103 Pasador de enganche,143,4,Sí,Cambio de herramienta por desgaste
+04/11/2026 21:44:00,OP-03,Tarde,TC-01,TX-1103 Pasador de enganche,43,0,No,
+04/11/2026 21:54:00,OP-05,Tarde,TC-01,TX-1802 Placa de anclaje,80,4,Sí,Atasco del transportador de viruta
+04/11/2026 21:56:00,OP-05,Tarde,CM-02,TX-1403 Tapa de cilindro,137,6,Sí,Cambio de herramienta por desgaste
+04/11/2026 21:56:00,OP-01,Tarde,CM-02,TX-1802 Placa de anclaje,102,0,No,
+05/11/2026 13:38:00,OP-04,Mañana,CM-02,TX-1301 Piñón de transmisión,37,0,Sí,Cambio de herramienta por desgaste
+05/11/2026 13:56:00,OP-04,Mañana,CM-01,TX-1301 Piñón de transmisión,96,2,No,
+05/11/2026 21:35:00,OP-05,Tarde,CM-02,TX-1103 Pasador de enganche,60,5,No,
+05/11/2026 21:54:00,OP-02,Tarde,CM-02,TX-1103 Pasador de enganche,69,3,No,
+05/11/2026 21:55:00,OP-03,Tarde,CM-01,TX-1802 Placa de anclaje,150,5,No,
+06/11/2026 13:31:00,OP-05,Mañana,TC-01,TX-1003 Casquillo de rodamiento,109,0,No,
+06/11/2026 13:47:00,OP-06,Mañana,TC-01,TX-1802 Placa de anclaje,150,6,No,
+06/11/2026 13:51:00,OP-04,Mañana,CM-02,TX-1802 Placa de anclaje,104,4,Sí,Ruido en el husillo
+06/11/2026 13:53:00,OP-03,Mañana,CM-02,TX-1503 Casquillo antivibración,108,2,Sí,Atasco del transportador de viruta
+06/11/2026 13:53:00,OP-03,Mañana,CM-02,TX-1301 Piñón de transmisión,36,0,No,
+06/11/2026 21:33:00,OP-01,Tarde,CM-01,TX-1802 Placa de anclaje,152,2,No,
+06/11/2026 21:40:00,OP-03,Tarde,TC-01,TX-1003 Casquillo de rodamiento,131,4,Sí,Atasco del transportador de viruta
+06/11/2026 21:52:00,OP-01,Tarde,FC-01,TX-1003 Casquillo de rodamiento,25,3,Sí,Rotura de plaquita
+09/11/2026 13:38:00,OP-02,Mañana,CM-01,TX-1003 Casquillo de rodamiento,91,5,No,
+09/11/2026 13:41:00,OP-04,Mañana,CM-02,TX-1301 Piñón de transmisión,102,0,No,
+09/11/2026 13:46:00,OP-02,Mañana,FC-01,TX-1301 Piñón de transmisión,50,2,No,
+09/11/2026 21:42:00,OP-01,Tarde,TC-02,TX-1403 Tapa de cilindro,147,5,Sí,Rotura de plaquita
+09/11/2026 21:56:00,OP-05,Tarde,CM-01,TX-1103 Pasador de enganche,99,0,No,
+10/11/2026 13:30:00,OP-01,Mañana,CM-02,TX-1103 Pasador de enganche,154,5,Sí,Falta de material
+10/11/2026 13:30:00,OP-02,Mañana,TC-02,TX-1503 Casquillo antivibración,113,4,No,
+10/11/2026 13:32:00,OP-06,Mañana,FC-01,TX-1301 Piñón de transmisión,97,5,No,
+10/11/2026 13:43:00,OP-02,Mañana,TC-01,TX-1003 Casquillo de rodamiento,149,4,No,
+10/11/2026 13:53:00,OP-06,Mañana,TC-02,TX-1503 Casquillo antivibración,26,0,No,
+10/11/2026 21:31:00,OP-02,Tarde,TC-02,TX-1103 Pasador de enganche,58,0,No,
+10/11/2026 21:50:00,OP-03,Tarde,CM-02,TX-1503 Casquillo antivibración,122,4,No,
+10/11/2026 21:53:00,OP-03,Tarde,CM-02,TX-1503 Casquillo antivibración,52,4,Sí,Falta de material
+11/11/2026 13:33:00,OP-04,Mañana,TC-02,TX-1103 Pasador de enganche,54,1,Sí,Falta de material
+11/11/2026 13:42:00,OP-02,Mañana,FC-01,TX-1403 Tapa de cilindro,150,5,No,
+11/11/2026 13:44:00,OP-02,Mañana,CM-02,TX-1403 Tapa de cilindro,60,0,No,
+11/11/2026 21:47:00,OP-04,Tarde,TC-01,TX-1103 Pasador de enganche,55,1,No,
+11/11/2026 21:55:00,OP-03,Tarde,TC-02,TX-1403 Tapa de cilindro,54,0,Sí,"Pieza fuera de cota, se ajusta corrector"
+11/11/2026 21:55:00,OP-05,Tarde,TC-02,TX-1503 Casquillo antivibración,113,3,Sí,Atasco del transportador de viruta
+11/11/2026 21:56:00,OP-03,Tarde,CM-02,TX-1003 Casquillo de rodamiento,48,2,No,
+12/11/2026 13:35:00,OP-06,Mañana,CM-02,TX-1503 Casquillo antivibración,73,0,Sí,Rotura de plaquita
+12/11/2026 13:51:00,OP-05,Mañana,CM-01,TX-1802 Placa de anclaje,74,3,No,
+12/11/2026 13:54:00,OP-04,Mañana,FC-01,TX-1802 Placa de anclaje,136,2,No,
+12/11/2026 21:30:00,OP-05,Tarde,CM-01,TX-1103 Pasador de enganche,108,3,No,
+12/11/2026 21:37:00,OP-03,Tarde,TC-02,TX-1301 Piñón de transmisión,47,4,No,
+12/11/2026 21:38:00,OP-02,Tarde,FC-01,TX-1301 Piñón de transmisión,156,6,Sí,Ruido en el husillo
+12/11/2026 21:39:00,OP-05,Tarde,TC-02,TX-1103 Pasador de enganche,63,0,No,
+12/11/2026 21:56:00,OP-05,Tarde,TC-01,TX-1802 Placa de anclaje,94,1,No,
+13/11/2026 13:37:00,OP-06,Mañana,TC-01,TX-1503 Casquillo antivibración,142,5,Sí,Falta de material
+13/11/2026 13:44:00,OP-05,Mañana,TC-01,TX-1802 Placa de anclaje,132,2,No,
+13/11/2026 13:47:00,OP-06,Mañana,FC-01,TX-1003 Casquillo de rodamiento,68,4,Sí,Ruido en el husillo
+13/11/2026 13:49:00,OP-04,Mañana,CM-01,TX-1802 Placa de anclaje,76,1,No,
+13/11/2026 13:59:00,OP-06,Mañana,FC-01,TX-1003 Casquillo de rodamiento,77,8,No,
+13/11/2026 21:36:00,OP-05,Tarde,CM-02,TX-1802 Placa de anclaje,150,5,Sí,Falta de material
+13/11/2026 21:45:00,OP-05,Tarde,TC-02,TX-1503 Casquillo antivibración,43,0,No,
+13/11/2026 21:46:00,OP-02,Tarde,FC-01,TX-1301 Piñón de transmisión,98,2,No,
