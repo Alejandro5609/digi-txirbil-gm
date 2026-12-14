@@ -3,33 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taller conectado de Alex</title>
-  <!-- Tailwind CSS (estilos) desde la nube (CDN) -->
+  <meta name="description" content="TXIRBIL Mecanizados: taller de precisión de Bizkaia para los sectores eólico, ferroviario y aeronáutico.">
+  <title>TXIRBIL · Taller de precisión</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
-
-  <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
-  <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="font-bold text-lg">TXIRBIL <span class="text-amber-400">Taller Conectado</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+<body class="min-h-screen bg-[#f4f2ec] text-[#20251f] antialiased">
+  <header class="border-b border-[#20251f]/10">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-5 sm:px-8">
+      <a href="#inicio" class="flex items-center gap-3" aria-label="TXIRBIL, ir al inicio">
+        <span class="grid h-10 w-10 place-items-center rounded-full bg-[#c4e65a] text-sm font-black tracking-tight">T.</span>
+        <span class="text-sm font-bold tracking-[0.18em]">TXIRBIL</span>
+      </a>
+      <nav aria-label="Navegación principal" class="flex gap-5 text-sm font-medium text-[#555b52] sm:gap-8">
+        <a class="transition hover:text-[#20251f]" href="#empresa">El taller</a>
+        <a class="transition hover:text-[#20251f]" href="#sectores">Sectores</a>
+      </nav>
     </div>
   </header>
 
-  <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
-    <p class="uppercase tracking-widest text-sm text-slate-500">Mecanizado de precisión desde 1994</p>
-    <h1 class="text-4xl font-bold mt-2">Bienvenido al taller conectado de TXIRBIL</h1>
-    <p class="mt-4 text-lg text-slate-600 max-w-2xl">
-      Esta web mostrará cómo la nube y las tecnologías digitales ayudan a un taller de mecanizado:
-      partes de trabajo digitales, máquinas conectadas y propuestas de mejora.
-    </p>
-    <p class="mt-8 text-xs text-slate-400">Página provisional de la plantilla de clase.</p>
+  <main id="inicio">
+    <section class="mx-auto grid max-w-7xl gap-10 px-5 pb-16 pt-12 sm:px-8 sm:pb-24 sm:pt-20 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-16">
+      <div>
+        <p class="mb-6 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#586d2c]">
+          <span class="h-2 w-2 rounded-full bg-[#a5c842]"></span>
+          Mecanizado de precisión · Bizkaia
+        </p>
+        <h1 class="max-w-xl text-5xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-6xl lg:text-7xl">
+          Damos forma a lo que mueve el mundo.
+        </h1>
+        <p class="mt-7 max-w-lg text-lg leading-8 text-[#62675f]">
+          Somos TXIRBIL, un taller de mecanizado de precisión. Fabricamos piezas a plano para empresas que necesitan fiabilidad en cada medida.
+        </p>
+        <a href="#empresa" class="mt-9 inline-flex items-center gap-3 rounded-full bg-[#20251f] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#3b4532]">
+          Conoce el taller <span aria-hidden="true">↓</span>
+        </a>
+        <p class="mt-10 text-sm text-[#74796f]"><span class="font-semibold text-[#20251f]">34 personas</span> · Un equipo, muchas piezas bien hechas.</p>
+      </div>
+
+      <figure class="relative">
+        <img
+          class="h-[340px] w-full rounded-2xl object-cover sm:h-[460px] lg:h-[540px]"
+          src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1800&q=85"
+          alt="Personal trabajando con maquinaria en un taller industrial"
+          fetchpriority="high">
+        <figcaption class="absolute bottom-4 left-4 rounded-full bg-white/90 px-4 py-2 text-xs font-medium text-[#454b42] backdrop-blur">
+          Precisión en cada proceso
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="empresa" class="bg-white">
+      <div class="mx-auto grid max-w-7xl gap-8 px-5 py-16 sm:px-8 sm:py-20 md:grid-cols-[0.7fr_1.3fr] md:gap-20">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#718a39]">Quiénes somos</p>
+          <h2 class="mt-4 text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">Un taller, hecho de precisión.</h2>
+        </div>
+        <div>
+          <p class="max-w-3xl text-lg leading-8 text-[#62675f]">
+            En TXIRBIL convertimos planos en componentes mecanizados: ejes, casquillos, bridas, piñones y soportes. Combinamos experiencia de taller y tecnología para entregar piezas preparadas para trabajar.
+          </p>
+          <p class="mt-5 max-w-3xl text-base leading-7 text-[#62675f]">
+            Nuestro proyecto <span class="font-semibold text-[#20251f]">Taller Conectado</span> acerca también los datos y las herramientas digitales al trabajo diario.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sectores" class="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#718a39]">Dónde estamos</p>
+          <h2 class="mt-4 text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">Sectores que necesitan precisión.</h2>
+        </div>
+        <p class="max-w-md text-base leading-7 text-[#62675f]">Fabricamos piezas para empresas de sectores exigentes, donde cada medida cuenta.</p>
+      </div>
+      <div class="mt-9 grid gap-4 sm:grid-cols-3">
+        <article class="rounded-2xl border border-[#20251f]/10 bg-white p-6 sm:p-7">
+          <span class="text-sm font-semibold text-[#718a39]">01</span>
+          <h3 class="mt-8 text-xl font-semibold">Eólico</h3>
+          <p class="mt-2 text-sm leading-6 text-[#62675f]">Componentes para la industria de la energía del viento.</p>
+        </article>
+        <article class="rounded-2xl border border-[#20251f]/10 bg-white p-6 sm:p-7">
+          <span class="text-sm font-semibold text-[#718a39]">02</span>
+          <h3 class="mt-8 text-xl font-semibold">Ferroviario</h3>
+          <p class="mt-2 text-sm leading-6 text-[#62675f]">Piezas mecanizadas para el sector del ferrocarril.</p>
+        </article>
+        <article class="rounded-2xl border border-[#20251f]/10 bg-white p-6 sm:p-7">
+          <span class="text-sm font-semibold text-[#718a39]">03</span>
+          <h3 class="mt-8 text-xl font-semibold">Aeronáutico</h3>
+          <p class="mt-2 text-sm leading-6 text-[#62675f]">Fabricación de precisión para el sector aeronáutico.</p>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
-    TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
+  <footer class="bg-[#20251f] text-white">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-8 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-8">
+      <p class="font-semibold tracking-[0.12em]">TXIRBIL · TALLER CONECTADO</p>
+      <p class="text-white/60">TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos</p>
+    </div>
   </footer>
 </body>
 </html>
